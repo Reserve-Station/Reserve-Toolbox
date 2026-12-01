@@ -1,9 +1,9 @@
 [submodule "NetSerializer"]
 	path = NetSerializer
-	url = https://github.com/space-wizards/netserializer
+	url = https://github.com/space-wizards/SpaceWizards.NetSerializer
 [submodule "Lidgren.Network"]
 	path = Lidgren.Network/Lidgren.Network
-	url = https://github.com/lmoa-svg/SpaceWizards.Lidgren.Network
+	url = https://github.com/Reserve-Station/SpaceWizards.Lidgren.Network
 [submodule "XamlX"]
 	path = XamlX
 	url = https://github.com/space-wizards/XamlX
